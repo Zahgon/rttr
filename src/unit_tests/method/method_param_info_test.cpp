@@ -33,24 +33,16 @@ using namespace rttr;
 struct method_param_info_test
 {
     void method_1()
-    {
-
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     void method_2(bool val_1, int val_2, float val_3)
-    {
-
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     void method_3(bool val_1, int val_2, float val_3)
-    {
-
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     bool method_with_default(int val_1, double val_2, bool val_3)
-    {
-        return false;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

@@ -33,9 +33,7 @@ using namespace rttr;
 struct dtor_invoke_test
 {
     dtor_invoke_test()
-    {
-
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
 };
 

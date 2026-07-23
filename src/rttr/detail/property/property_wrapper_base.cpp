@@ -37,98 +37,72 @@ namespace detail
 property_wrapper_base::property_wrapper_base(string_view name, type declaring_type) RTTR_NOEXCEPT
 :   m_name(name),
     m_declaring_type(declaring_type)
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 property_wrapper_base::~property_wrapper_base()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void property_wrapper_base::init() RTTR_NOEXCEPT
-{
-    get_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property_wrapper_base::is_valid() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view property_wrapper_base::get_name() const RTTR_NOEXCEPT
-{
-    return m_name;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type property_wrapper_base::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_declaring_type;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 access_levels property_wrapper_base::get_access_level() const RTTR_NOEXCEPT
-{
-    return access_levels::public_access;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property_wrapper_base::is_readonly() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property_wrapper_base::is_static() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type property_wrapper_base::get_type() const RTTR_NOEXCEPT
-{
-    return get_invalid_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant property_wrapper_base::get_metadata(const variant& key) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property_wrapper_base::set_value(instance& object, argument& arg) const
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant property_wrapper_base::get_value(instance& object) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void property_wrapper_base::visit(visitor& visitor, property prop) const RTTR_NOEXCEPT
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

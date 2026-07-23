@@ -33,12 +33,12 @@
 
 static int some_global_property = 12;
 
-static bool get_prop_as_function() { return true; }
+static bool get_prop_as_function() { __builtin_trap() /* STUB: not implemented */; }
 
 static std::string g_text;
 
-static void set_global_value(std::string text) { g_text = text; }
-static std::string get_global_value() { return g_text; }
+static void set_global_value(std::string text) { __builtin_trap() /* STUB: not implemented */; }
+static std::string get_global_value() { __builtin_trap() /* STUB: not implemented */; }
 
 using namespace rttr;
 

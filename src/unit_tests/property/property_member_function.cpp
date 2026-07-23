@@ -42,18 +42,17 @@ using func_ptr = void(*)(int);
 struct property_member_func_test
 {
     property_member_func_test() : m_int_value(12)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
-    const std::string& get_text() const { return m_text; }
-    void set_text(const std::string& text) { m_text = text; }
+    const std::string& get_text() const { __builtin_trap() /* STUB: not implemented */; }
+    void set_text(const std::string& text) { __builtin_trap() /* STUB: not implemented */; }
 
-    int get_int_value() { return m_int_value; }
+    int get_int_value() { __builtin_trap() /* STUB: not implemented */; }
 
-    int& get_int_ref() { return m_int_value; }
+    int& get_int_ref() { __builtin_trap() /* STUB: not implemented */; }
 
-    void set_function_cb(func_ptr cb) { m_funcPtr = cb; }
-    func_ptr get_function_cb() const { return m_funcPtr; }
+    void set_function_cb(func_ptr cb) { __builtin_trap() /* STUB: not implemented */; }
+    func_ptr get_function_cb() const { __builtin_trap() /* STUB: not implemented */; }
 
     std::string     m_text;
     int             m_int_value;
@@ -63,8 +62,7 @@ struct property_member_func_test
 };
 
 static void my_callback(int)
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

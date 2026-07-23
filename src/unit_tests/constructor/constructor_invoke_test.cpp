@@ -33,24 +33,17 @@ using namespace rttr;
 struct ctor_invoke_test
 {
     ctor_invoke_test(bool is_default_ctor = true)
-    {
-        default_ctor_invoked = is_default_ctor;
-        func_as_ctor_invoked = is_default_ctor;
-    }
-    ctor_invoke_test(const ctor_invoke_test& other) { cpy_ctor_invoked = true; }
+    { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_test(const ctor_invoke_test& other) { __builtin_trap() /* STUB: not implemented */; }
     ctor_invoke_test(int param_1, double param_2)
-    {
-        value_1 = param_1;
-        value_2 = param_2;
-        custom_ctor_invoked = true;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
     ctor_invoke_test(ctor_invoke_test&& other)
     :   value_1(std::move(other.value_1)), value_2(std::move(other.value_2)), _text(std::move(other._text))
-    {}
+    { __builtin_trap() /* STUB: not implemented */; }
 
-    ctor_invoke_test(int p1, int p2, int p3, int p4, int p5, int p6, const int* p7){ value_1 = p1; value_2 = p2; }
+    ctor_invoke_test(int p1, int p2, int p3, int p4, int p5, int p6, const int* p7){ __builtin_trap() /* STUB: not implemented */; }
 
-    static ctor_invoke_test create_object() { return ctor_invoke_test(false); }
+    static ctor_invoke_test create_object() { __builtin_trap() /* STUB: not implemented */; }
 
     bool default_ctor_invoked   = false;
     bool cpy_ctor_invoked       = false;
@@ -63,29 +56,29 @@ struct ctor_invoke_test
 
 struct ctor_invoke_arg_test
 {
-    ctor_invoke_arg_test() {}
-    ctor_invoke_arg_test(int) {}
-    ctor_invoke_arg_test(int, int) {}
-    ctor_invoke_arg_test(int, int, int) {}
-    ctor_invoke_arg_test(int, int, int, int) {}
-    ctor_invoke_arg_test(int, int, int, int, int) {}
-    ctor_invoke_arg_test(int, int, int, int, int, int) {}
-    ctor_invoke_arg_test(int, int, int, int, int, int, int) {}
+    ctor_invoke_arg_test() { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int, int) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_invoke_arg_test(int, int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
 };
 
 struct ctor_func_invoke_arg_test
 {
-    static ctor_func_invoke_arg_test create() { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int) { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int, int) { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int, int, int) { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int, int, int, int) { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int, int, int, int, int) { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int, int, int, int, int, int) { return ctor_func_invoke_arg_test(); }
-    static ctor_func_invoke_arg_test create(int, int, int, int, int, int, int) { return ctor_func_invoke_arg_test(); }
+    static ctor_func_invoke_arg_test create() { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int, int) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_func_invoke_arg_test create(int, int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
 
 private:
-    ctor_func_invoke_arg_test() {}
+    ctor_func_invoke_arg_test() { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

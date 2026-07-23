@@ -35,7 +35,7 @@ struct property_order_test_base
 {
     property_order_test_base()
         : _whoami( "I am a base property" )
-    {}
+    { __builtin_trap() /* STUB: not implemented */; }
     virtual ~property_order_test_base() = default ;
 
     std::string _whoami ;
@@ -126,9 +126,7 @@ TEST_CASE("property - approach1_order_properties_base()", "[property]")
 }
 
 TEST_CASE("property - approach1_order_properties_derived()", "[property]")
-{
-    check_prop_order1<property_order_test_derived>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 TEST_CASE("property - approach2_order_properties_base()", "[property]")
 {

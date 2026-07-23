@@ -90,16 +90,7 @@ TEST_CASE("variant::to_int32() - from char", "[variant]")
 RTTR_BEGIN_DISABLE_CONDITIONAL_EXPR_WARNING
 
     if (std::numeric_limits<char>::is_signed)
-    {
-        SECTION("valid conversion negative")
-        {
-            variant var = char(-60);
-            bool ok = false;
-            CHECK(var.to_int32(&ok) == -60);
-            CHECK(ok == true);
-            CHECK(var.convert(type::get<int32_t>()) == true);
-        }
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
 RTTR_END_DISABLE_CONDITIONAL_EXPR_WARNING
 

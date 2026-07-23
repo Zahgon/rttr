@@ -44,18 +44,18 @@ namespace
 {
     struct custom_type
     {
-        custom_type(){}
+        custom_type(){ __builtin_trap() /* STUB: not implemented */; }
         int value = 23;
 
-        int my_func() { return value; }
-        int my_const_func() const { return value; }
+        int my_func() { __builtin_trap() /* STUB: not implemented */; }
+        int my_const_func() const { __builtin_trap() /* STUB: not implemented */; }
     };
 
     typedef int(custom_type::*mem_obj_ptr_t);
     typedef int(custom_type::*mem_func_ptr_t)(void);
     typedef int(custom_type::*mem_const_func_ptr_t)(void)const;
 
-    int my_free_func() { return 42; }
+    int my_free_func() { __builtin_trap() /* STUB: not implemented */; }
 
     typedef int(*func_ptr_t)(void);
 } // end namespace anonymous
@@ -279,10 +279,7 @@ TEST_CASE("Test get_wrapper_adressof", "[wrapped_raw_addressof]")
 
 template<typename T1, typename T2>
 bool raw_type_check()
-{
-    static_assert(std::is_same<typename detail::raw_type<T1>::type, T2>::value, "Types are not the same!");
-    return true;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
@@ -466,10 +463,7 @@ TEST_CASE("Test raw_type type traits", "[raw_type<T>]")
 
 template<typename T1, typename T2>
 bool raw_array_type_check()
-{
-    static_assert(std::is_same<typename detail::raw_array_type<T1>::type, T2>::value, "Types are not the same!");
-    return true;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 ////////////////////////////////////////////////////////////////////////////////////////
 

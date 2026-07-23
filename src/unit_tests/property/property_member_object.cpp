@@ -43,8 +43,7 @@ struct property_member_obj_test
 {
     property_member_obj_test()
     : _p1(0), _p3(1000, 42)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
 
 

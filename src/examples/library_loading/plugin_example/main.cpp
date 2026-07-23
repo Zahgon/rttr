@@ -36,17 +36,13 @@
 
 struct MyPluginClass
 {
-    MyPluginClass(){}
+    MyPluginClass(){ __builtin_trap() /* STUB: not implemented */; }
 
     void perform_calculation()
-    {
-        value += 12;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     void perform_calculation(int new_value)
-    {
-        value += new_value;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     int value = 0;
 };

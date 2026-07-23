@@ -35,7 +35,7 @@ struct type_with_equal_operator
 {
     int i;
 
-    bool operator ==(const type_with_equal_operator& other) const { return (i == other.i); }
+    bool operator ==(const type_with_equal_operator& other) const { __builtin_trap() /* STUB: not implemented */; }
 };
 
 struct type_with_no_equal_operator
@@ -318,22 +318,19 @@ TEST_CASE("variant::operator==() - std::string", "[variant]")
 
 struct point
 {
-    point(int x, int y) : _x(x), _y(y) {}
+    point(int x, int y) : _x(x), _y(y) { __builtin_trap() /* STUB: not implemented */; }
 
-    point(const point& other) : _x(other._x), _y(other._y) { }
+    point(const point& other) : _x(other._x), _y(other._y) { __builtin_trap() /* STUB: not implemented */; }
 
-    point(point&& other) : _x(other._x), _y(other._y) { other._x = 0; other._y = 0; }
+    point(point&& other) : _x(other._x), _y(other._y) { __builtin_trap() /* STUB: not implemented */; }
 
-    bool operator ==(const point& other) const { return (_x == other._x && _y == other._y); }
+    bool operator ==(const point& other) const { __builtin_trap() /* STUB: not implemented */; }
     int _x;
     int _y;
 };
 
 static std::string convert_to_string(const point& p, bool& ok)
-{
-    ok = true;
-    return "[" + std::to_string(p._x) + ", " + std::to_string(p._y) + "]";
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 TEST_CASE("variant::operator==() - custom", "[variant]")
 {

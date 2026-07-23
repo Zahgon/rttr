@@ -32,18 +32,18 @@ using namespace rttr;
 
 struct ctor_misc_test
 {
-    ctor_misc_test(){}
+    ctor_misc_test(){ __builtin_trap() /* STUB: not implemented */; }
 
-    ctor_misc_test(int value){}
+    ctor_misc_test(int value){ __builtin_trap() /* STUB: not implemented */; }
 
-    static ctor_misc_test create_object(int value) { return ctor_misc_test(value); }
+    static ctor_misc_test create_object(int value) { __builtin_trap() /* STUB: not implemented */; }
 
     int m_value;
 };
 
 struct not_copyable_ctor
 {
-    not_copyable_ctor(){}
+    not_copyable_ctor(){ __builtin_trap() /* STUB: not implemented */; }
 
     private:
         not_copyable_ctor(const not_copyable_ctor&);

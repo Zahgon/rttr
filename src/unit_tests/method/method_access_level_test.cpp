@@ -32,11 +32,11 @@ using namespace rttr;
 
 struct method_access_level_test
 {
-    void method_1() {}
-    void method_2() {}
-    void method_3() {}
+    void method_1() { __builtin_trap() /* STUB: not implemented */; }
+    void method_2() { __builtin_trap() /* STUB: not implemented */; }
+    void method_3() { __builtin_trap() /* STUB: not implemented */; }
 
-    void default_method(int value = 23) {}
+    void default_method(int value = 23) { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

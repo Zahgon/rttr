@@ -49,31 +49,21 @@ enum E_MetaData
 static bool free_function_called = false;
 
 void free_function(bool value)
-{
-    free_function_called = value;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void free_function(int& value)
-{
-    value = 42;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 std::string& get_global_string()
-{
-    static std::string text = "hello world";
-    return text;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 struct base_not_registered
 {
     bool some_method()
-    {
-        return true;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     void other_method(int i)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 };
 
 struct derive_registered : base_not_registered

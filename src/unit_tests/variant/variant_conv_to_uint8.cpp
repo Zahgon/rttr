@@ -90,16 +90,7 @@ TEST_CASE("variant::to_uint8() - from char", "[variant]")
 RTTR_BEGIN_DISABLE_CONDITIONAL_EXPR_WARNING
 
     if (std::numeric_limits<char>::is_signed)
-    {
-        SECTION("invalid conversion negative")
-        {
-            variant var = char(-60);
-            bool ok = false;
-            CHECK(var.to_uint8(&ok) == 0);
-            CHECK(ok == false);
-            CHECK(var.convert(type::get<uint8_t>()) == false);
-        }
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
 RTTR_END_DISABLE_CONDITIONAL_EXPR_WARNING
 

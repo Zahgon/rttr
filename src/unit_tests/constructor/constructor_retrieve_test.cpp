@@ -32,14 +32,14 @@ using namespace rttr;
 
 struct ctor_test
 {
-    ctor_test(){}
-    ctor_test(const ctor_test& other) {}
-    ctor_test(int, double) {}
+    ctor_test(){ __builtin_trap() /* STUB: not implemented */; }
+    ctor_test(const ctor_test& other) { __builtin_trap() /* STUB: not implemented */; }
+    ctor_test(int, double) { __builtin_trap() /* STUB: not implemented */; }
 
-    static ctor_test create_object() { return ctor_test(); }
+    static ctor_test create_object() { __builtin_trap() /* STUB: not implemented */; }
 };
 
-static ctor_test global_create_object() { return ctor_test(); }
+static ctor_test global_create_object() { __builtin_trap() /* STUB: not implemented */; }
 
 RTTR_REGISTRATION
 {

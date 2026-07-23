@@ -33,39 +33,5 @@
 using namespace rttr;
 
 int main(int argc, char** argv)
-{
-    chaiscript::ChaiScript chai;
-    chaiscript_visitor chai_vi(chai);
-
-    // here we bind at runtime, with no compile time information, the class "player"
-    // to 'chaiscript'
-    chai_vi.visit(type::get_by_name("player"));
-
-    std::string script = R"(
-                            var obj = player(12)
-                            obj.shoot()
-                            obj.speed = 23
-                            obj.set_hp(12);
-                            print("")
-                            print("speed: ${obj.speed}")
-                            print("bullets: ${obj.bullets}")
-                            print("hp: ${obj.get_hp()}")
-                            )";
-    try
-    {
-        chai.eval(script);
-    }
-    catch(const chaiscript::exception::bad_boxed_cast& e)
-    {
-        auto f = e.what();
-        std::cerr << f;
-    }
-    catch (const chaiscript::exception::eval_error &e)
-    {
-        auto f = e.reason;
-        std::cerr << f;
-    }
-    std::cout << "\n";
-    return 0;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 

@@ -43,51 +43,5 @@ using namespace rttr;
 #endif
 
 int main(int argc, char** argv)
-{
-    library lib(library_name); // load the actual plugin
-
-    if (!lib.load())
-    {
-        std::cerr << lib.get_error_string() << std::endl;
-        return -1;
-    }
-
-    {   // scope is important, because we have to free all data before we unload the library
-
-        // print all classes contained in the library
-        for (auto t : lib.get_types())
-        {
-            if (t.is_class() && !t.is_wrapper())
-                std::cout << t.get_name() << std::endl;
-        }
-        // we cannot use the actual type, to get the type information,
-        // thus we use string to retrieve it
-        auto t = type::get_by_name("MyPluginClass");
-
-        // iterate over all methods of the class
-        for (auto meth : t.get_methods())
-        {
-            std::cout << meth.get_signature() << std::endl;
-        }
-
-        // work with the new type
-        auto var = t.create();
-        t.invoke("perform_calculation", var, {});
-        std::cout << t.get_property_value("value", var).to_int() << std::endl; // prints "12"
-    } // all data has to be remove before unload the library, otherwise we get UB
-
-    if (!lib.unload())
-    {
-        std::cerr << lib.get_error_string() << std::endl;
-        return -1;
-    }
-
-    auto t = type::get_by_name("MyPlugin");
-    if (t.is_valid())
-    {
-        std::cerr << "the type: " << t.get_name() << " should not be valid!";
-    }
-
-    return 0;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 

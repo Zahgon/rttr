@@ -40,16 +40,7 @@ namespace detail
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool compare_types_equal(const void* lhs, const void* rhs, const type& t, bool& ok)
-{
-    if (auto cmp_f = t.get_equal_comparator())
-    {
-        ok = true;
-        return cmp_f->cmp(lhs, rhs);
-    }
-
-    ok = false;
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

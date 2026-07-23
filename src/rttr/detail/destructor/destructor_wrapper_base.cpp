@@ -41,36 +41,27 @@ destructor_wrapper_base::destructor_wrapper_base() RTTR_NOEXCEPT
 /////////////////////////////////////////////////////////////////////////////////////////
 
 destructor_wrapper_base::~destructor_wrapper_base()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool destructor_wrapper_base::is_valid() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type destructor_wrapper_base::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return get_invalid_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type destructor_wrapper_base::get_destructed_type() const RTTR_NOEXCEPT
-{
-    return get_invalid_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool destructor_wrapper_base::invoke(variant& obj) const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

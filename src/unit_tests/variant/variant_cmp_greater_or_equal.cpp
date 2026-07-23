@@ -38,9 +38,9 @@ struct custom_compare_type
 {
     T i;
 
-    bool operator==(const custom_compare_type<T>& other) const { return (i == other.i); }
+    bool operator==(const custom_compare_type<T>& other) const { __builtin_trap() /* STUB: not implemented */; }
 
-    bool operator<(const custom_compare_type<T>& other) const { return (i < other.i); }
+    bool operator<(const custom_compare_type<T>& other) const { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

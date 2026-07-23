@@ -38,16 +38,11 @@ namespace detail
 
 template<>
 destructor create_item(const destructor_wrapper_base* wrapper)
-{
-    return destructor(wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 template<>
 destructor create_invalid_item()
-{
-    static const destructor_wrapper_base invalid_wrapper;
-    return destructor(&invalid_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // end namespace detail
 
@@ -55,58 +50,42 @@ destructor create_invalid_item()
 
 destructor::destructor(const detail::destructor_wrapper_base* wrapper) RTTR_NOEXCEPT
 :   m_wrapper(wrapper)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool destructor::is_valid() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 destructor::operator bool() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type destructor::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_declaring_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type destructor::get_destructed_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_destructed_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool destructor::invoke(variant& obj) const RTTR_NOEXCEPT
-{
-    return m_wrapper->invoke(obj);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool destructor::operator==(const destructor& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper == other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool destructor::operator!=(const destructor& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper != other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

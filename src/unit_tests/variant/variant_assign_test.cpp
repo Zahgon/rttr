@@ -33,17 +33,14 @@ using namespace rttr;
 
 struct simple_type
 {
-    simple_type() {}
+    simple_type() { __builtin_trap() /* STUB: not implemented */; }
     simple_type(const simple_type& other)
     :   moved(other.moved),
         moved_from(other.moved_from)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
     simple_type(simple_type&& other)
     :   moved(true)
-    {
-        other.moved_from = true;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     bool moved = false;
     bool moved_from = false;
@@ -51,10 +48,10 @@ struct simple_type
 
 struct big_type : simple_type
 {
-    big_type() {}
-    big_type(const big_type& other) : simple_type(other) {}
+    big_type() { __builtin_trap() /* STUB: not implemented */; }
+    big_type(const big_type& other) : simple_type(other) { __builtin_trap() /* STUB: not implemented */; }
 
-    big_type(big_type&& other) : simple_type(std::forward<simple_type>(other)) {}
+    big_type(big_type&& other) : simple_type(std::forward<simple_type>(other)) { __builtin_trap() /* STUB: not implemented */; }
 
     double value;
     double value_2;

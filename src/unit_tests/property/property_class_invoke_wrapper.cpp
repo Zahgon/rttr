@@ -39,7 +39,7 @@ using namespace std;
 
 struct property_wrapper_test_base
 {
-    virtual ~property_wrapper_test_base() {}
+    virtual ~property_wrapper_test_base() { __builtin_trap() /* STUB: not implemented */; }
     int p1;
 
     RTTR_ENABLE();

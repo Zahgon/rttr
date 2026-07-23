@@ -40,22 +40,22 @@ enum E_MetaData
 
 struct method_misc_test
 {
-    method_misc_test() { }
-    void func(){ }
+    method_misc_test() { __builtin_trap() /* STUB: not implemented */; }
+    void func(){ __builtin_trap() /* STUB: not implemented */; }
 
-    int func_return(){ return 42; }
+    int func_return(){ __builtin_trap() /* STUB: not implemented */; }
 
-    void default_func(std::string value = "text") {}
+    void default_func(std::string value = "text") { __builtin_trap() /* STUB: not implemented */; }
 
-    static void static_func() {}
+    static void static_func() { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 struct base_class_with_methods
 {
-    base_class_with_methods(){}
-    void some_method() {}
+    base_class_with_methods(){ __builtin_trap() /* STUB: not implemented */; }
+    void some_method() { __builtin_trap() /* STUB: not implemented */; }
 
     RTTR_ENABLE()
 };
@@ -111,20 +111,7 @@ TEST_CASE("method - get_name()", "[method]")
 /////////////////////////////////////////////////////////////////////////////////////////
 
 TEST_CASE("method - is_static()", "[method]")
-{
-    method meth = type::get_by_name("method_misc_test").get_method("static_func");
-    CHECK(meth.is_static() == true);
-
-    meth = type::get_by_name("method_misc_test").get_method("func");
-    CHECK(meth.is_static() == false);
-
-    meth = type::get_by_name("method_misc_test").get_method("default_func");
-    CHECK(meth.is_static() == false);
-
-    // negative test
-    meth = type::get_by_name("method_misc_test").get_method("");
-    CHECK(meth.is_static() == false);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

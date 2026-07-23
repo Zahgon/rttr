@@ -45,321 +45,100 @@ struct MyCustomType
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_empty_ctor()
-{
-    return nonius::benchmark("empty", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_void_ctor()
-{
-    return nonius::benchmark("void", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-            vec[i].construct(rttr::detail::void_variant_type{});
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_string_ctor()
-{
-    return nonius::benchmark("std::string", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct(std::string("hello"));
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_char_ctor()
-{
-    return nonius::benchmark("char", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct("hello");
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_float_ctor()
-{
-    return nonius::benchmark("float", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct(42.0f);
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_double_ctor()
-{
-    return nonius::benchmark("double", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct(42.0);
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_int_ctor()
-{
-    return nonius::benchmark("int", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct(42);
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_bool_ctor()
-{
-    return nonius::benchmark("bool", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct(true);
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_custom_ctor()
-{
-    return nonius::benchmark("custom", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::storage_for<rttr::variant>> vec(meter.runs());
-        meter.measure([&](int i )
-        {
-           vec[i].construct(MyCustomType());
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_empty_dtor()
-{
-    return nonius::benchmark("empty", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct();
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_void_dtor()
-{
-    return nonius::benchmark("void", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(rttr::detail::void_variant_type{});
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_string_dtor()
-{
-    return nonius::benchmark("std::string", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(std::string("hello"));
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_char_dtor()
-{
-    return nonius::benchmark("char", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct("hello");
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_float_dtor()
-{
-    return nonius::benchmark("float", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(42.0f);
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_double_dtor()
-{
-    return nonius::benchmark("double", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(42.0);
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_int_dtor()
-{
-    return nonius::benchmark("int", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(static_cast<int>(42));
-
-        meter.measure([&](int i )
-        {
-            vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_bool_dtor()
-{
-    return nonius::benchmark("bool", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(true);
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 nonius::benchmark bench_variant_custom_dtor()
-{
-    return nonius::benchmark("custom", [](nonius::chronometer meter)
-    {
-        std::vector<nonius::destructable_object<rttr::variant>> vec(meter.runs());
-        for(auto&& item : vec)
-            item.construct(MyCustomType());
-
-        meter.measure([&](int i )
-        {
-           vec[i].destruct();
-        });
-    });
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void bench_variant_create()
-{
-    nonius::configuration cfg;
-    cfg.title = "rttr::variant creation";
-
-    nonius::html_group_reporter reporter;
-    reporter.set_output_file("benchmark_variant_creation.html");
-
-    reporter.set_current_group_name("constructor", "The construction of a <code>rttr::variant</code> with automatic storage.");
-    nonius::benchmark benchmarks_group_1[] = { bench_variant_empty_ctor(),
-                                               bench_variant_void_ctor(),
-                                               bench_variant_string_ctor(),
-                                               bench_variant_char_ctor(),
-                                               bench_variant_double_ctor(),
-                                               bench_variant_float_ctor(),
-                                               bench_variant_int_ctor(),
-                                               bench_variant_bool_ctor(),
-                                               bench_variant_custom_ctor()};
-    nonius::go(cfg, std::begin(benchmarks_group_1), std::end(benchmarks_group_1), reporter);
-
-    reporter.set_current_group_name("destructor", "The destruction of a <code>rttr::variant</code> with automatic storage.");
-    nonius::benchmark benchmarks_group_2[] = { bench_variant_empty_dtor(),
-                                               bench_variant_void_dtor(),
-                                               bench_variant_string_dtor(),
-                                               bench_variant_char_dtor(),
-                                               bench_variant_double_dtor(),
-                                               bench_variant_float_dtor(),
-                                               bench_variant_int_dtor(),
-                                               bench_variant_custom_dtor(),
-                                               bench_variant_bool_dtor()};
-    nonius::go(cfg, std::begin(benchmarks_group_2), std::end(benchmarks_group_2), reporter);
-
-    reporter.generate_report();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////

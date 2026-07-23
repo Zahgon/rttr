@@ -37,33 +37,17 @@ namespace detail
 /////////////////////////////////////////////////////////////////////////////////////////
 
 registration_executer::registration_executer()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 registration_executer::~registration_executer()
-{
-    for (auto&& item : m_list)
-    {
-        item.second();
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void registration_executer::add_registration_func(const void* key, std::function<void(void)> func)
-{
-    auto itr = std::find_if(m_list.begin(), m_list.end(), [key](const item_type& item) { return (item.first == key); });
-    if (itr != m_list.end())
-    {
-        itr->second = std::move(func);
-    }
-    else
-    {
-        m_list.emplace_back(std::make_pair(key, func));
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

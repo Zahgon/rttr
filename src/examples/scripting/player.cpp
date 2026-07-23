@@ -34,51 +34,30 @@ using namespace rttr;
 
 player::player()
 :   player(3, 100)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 player::player(int ammo)
 :   player(ammo, 100)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 player::player(int ammo, int hitpoints)
 :   bullets(ammo), hp(hitpoints)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void player::boost()
-{
-    speed += 10;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool player::shoot()
-{
-    if (bullets < 1)
-        return false;
-    --bullets;
-
-    std::cout << "shoot";
-    return true;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 void player::set_hp(int value)
-{
-    hp = value;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 int player::get_hp() const
-{
-    return hp;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 player player::create_player(int ammo)
-{
-    return player(ammo);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

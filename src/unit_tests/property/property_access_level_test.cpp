@@ -39,10 +39,10 @@ public:
     bool value_5;
     double value_8;
 
-    int get_value_1() { return value_1; }
+    int get_value_1() { __builtin_trap() /* STUB: not implemented */; }
 
-    double get_value_2() const { return value_8; }
-    void set_value_2(double value) { value_8 = value; }
+    double get_value_2() const { __builtin_trap() /* STUB: not implemented */; }
+    void set_value_2(double value) { __builtin_trap() /* STUB: not implemented */; }
 
 protected:
     int value_2;

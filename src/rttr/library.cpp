@@ -47,58 +47,22 @@ class library_manager
 {
     public:
         static std::shared_ptr<library_private> create_or_find_library(string_view file_name, string_view version)
-        {
-            auto& manager = get_instance();
-            std::lock_guard<std::mutex> lock(manager.m_library_mutex);
-
-            auto file_as_string = file_name.to_string();
-            auto itr = manager.m_library_map.find(file_as_string);
-            if (itr != manager.m_library_map.end())
-                return itr->second;
-
-            auto lib = std::make_shared<library_private>(file_name, version);
-
-            manager.m_library_map.emplace(std::move(file_as_string), lib);
-
-            return lib;
-        }
+        { __builtin_trap() /* STUB: not implemented */; }
 
         ~library_manager()
-        {
-            clean_all_libs();
-        }
+        { __builtin_trap() /* STUB: not implemented */; }
 
         static void remove_item(const std::shared_ptr<library_private>& item)
-        {
-            auto& manager = get_instance();
-            std::lock_guard<std::mutex> lock(manager.m_library_mutex);
-
-            auto itr = manager.m_library_map.find(item->get_file_name().to_string()); // because we use string_view to find the item
-            if (itr != manager.m_library_map.end())
-                manager.m_library_map.erase(itr);
-        }
+        { __builtin_trap() /* STUB: not implemented */; }
 
     private:
-        library_manager() {}
+        library_manager() { __builtin_trap() /* STUB: not implemented */; }
 
         static library_manager& get_instance()
-        {
-            static library_manager obj;
-            return obj;
-        }
+        { __builtin_trap() /* STUB: not implemented */; }
 
         void clean_all_libs()
-        {
-            for (auto& item : m_library_map)
-            {
-                // only the manager holds library pointer, thus we can now unload
-                if (item.second.use_count() == 1)
-                {
-                    item.second->set_load_count(1); // this will implicit force an unload of the library
-                    item.second->unload();
-                }
-            }
-        }
+        { __builtin_trap() /* STUB: not implemented */; }
 
         // use std::less in order to use string_view for finding the item
         std::map<std::string, std::shared_ptr<library_private>> m_library_map;
@@ -111,88 +75,52 @@ class library_manager
 library::library(string_view file_name, string_view version)
 :   m_pimpl(detail::library_manager::create_or_find_library(file_name, version)),
     m_is_loaded(false)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 library::~library()
-{
-    // the library_manager holds an instance too, so the use_count is always >= 2
-    // when 2 are left, it means there exist only one "library" instance
-    if (m_pimpl.use_count() == 2 && m_pimpl->get_load_count() == 0)
-        detail::library_manager::remove_item(m_pimpl);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool library::load()
-{
-    if (m_is_loaded)
-        return m_pimpl->is_loaded();
-
-    m_is_loaded = true;
-    return m_pimpl->load();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool library::unload()
-{
-    if (m_is_loaded)
-    {
-        m_is_loaded = false;
-        return m_pimpl->unload();
-    }
-    else
-    {
-        return false;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool library::is_loaded() const RTTR_NOEXCEPT
-{
-    return m_pimpl->is_loaded();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view library::get_file_name() const RTTR_NOEXCEPT
-{
-    return m_pimpl->get_qualified_filename().empty() ? m_pimpl->get_file_name() :
-                                                       m_pimpl->get_qualified_filename();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view library::get_error_string() const RTTR_NOEXCEPT
-{
-    return m_pimpl->get_error_string();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<type> library::get_types() const RTTR_NOEXCEPT
-{
-    return m_pimpl->get_types();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<property> library::get_global_properties() const RTTR_NOEXCEPT
-{
-    return m_pimpl->get_global_properties();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<method> library::get_global_methods() const RTTR_NOEXCEPT
-{
-    return m_pimpl->get_global_methods();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

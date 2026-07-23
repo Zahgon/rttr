@@ -95,94 +95,64 @@ namespace ns_foo
 /////////////////////////////////////////////////////////////////////////////////////////
 
 method_class::method_class()
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 method_class::~method_class()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::method_0()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::method_v()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::void_method()
-{
-    method_void_called = true;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 int method_class::int_method()
-{
-    return 42;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 std::string method_class::string_method()
-{
-    return std::string("some text");
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::void_method_arg_1(int arg_1)
-{
-    value_1 = arg_1;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::void_method_arg_2(int arg_1, int arg_2)
-{
-    value_1 = arg_1;
-    value_2 = arg_2;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::void_method_arg_3(int arg_1, int arg_2, int arg_3)
-{
-    value_1 = arg_1;
-    value_2 = arg_2;
-    value_3 = arg_3;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::void_method_arg_8(int arg_1, int arg_2, int arg_3,
                                      int arg_4, int arg_5, int arg_6,
                                      int arg_7, int arg_8)
-{
-    value_1 = arg_1;
-    value_2 = arg_2;
-    value_3 = arg_3;
-    value_4 = arg_4;
-    value_5 = arg_5;
-    value_6 = arg_6;
-    value_7 = arg_7;
-    value_8 = arg_8;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_class::method_ptr_arg(int* ptr)
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

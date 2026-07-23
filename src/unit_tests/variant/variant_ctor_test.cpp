@@ -87,17 +87,14 @@ TEST_CASE("constructor", "[variant]")
 
 struct simple_type
 {
-    simple_type() {}
+    simple_type() { __builtin_trap() /* STUB: not implemented */; }
     simple_type(const simple_type& other)
     :   moved(other.moved),
         moved_from(other.moved_from)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
     simple_type(simple_type&& other)
     :   moved(true)
-    {
-        other.moved_from = true;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     bool moved = false;
     bool moved_from = false;
@@ -105,10 +102,10 @@ struct simple_type
 
 struct big_type : simple_type
 {
-    big_type() {}
-    big_type(const big_type& other) : simple_type(other) {}
+    big_type() { __builtin_trap() /* STUB: not implemented */; }
+    big_type(const big_type& other) : simple_type(other) { __builtin_trap() /* STUB: not implemented */; }
 
-    big_type(big_type&& other) : simple_type(std::forward<simple_type>(other)) {}
+    big_type(big_type&& other) : simple_type(std::forward<simple_type>(other)) { __builtin_trap() /* STUB: not implemented */; }
 
     double value;
     double value_2;
@@ -146,12 +143,7 @@ TEST_CASE("move ctor", "[variant]")
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool is_stored_internally(const void* obj, const rttr::variant& var)
-{
-  std::uintptr_t a_addr = reinterpret_cast<std::uintptr_t>(&var);
-  std::uintptr_t a_end = a_addr + sizeof(var);
-  std::uintptr_t obj_addr = reinterpret_cast<std::uintptr_t>(obj);
-  return (a_addr <= obj_addr) && (obj_addr < a_end);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
@@ -219,15 +211,13 @@ TEST_CASE("check storage type", "[variant]")
 
 struct self_aware
 {
-    self_aware() { }
+    self_aware() { __builtin_trap() /* STUB: not implemented */; }
     ~self_aware()
-    {
-        CHECK(self == this);
-    }
-    self_aware(const self_aware&) { }
-    self_aware& operator=(const self_aware&) { return *this; }
-    self_aware(self_aware&&) RTTR_NOEXCEPT_OR_NOTHROW { }
-    self_aware& operator=(self_aware&&) RTTR_NOEXCEPT_OR_NOTHROW { return *this; }
+    { __builtin_trap() /* STUB: not implemented */; }
+    self_aware(const self_aware&) { __builtin_trap() /* STUB: not implemented */; }
+    self_aware& operator=(const self_aware&) { __builtin_trap() /* STUB: not implemented */; }
+    self_aware(self_aware&&) RTTR_NOEXCEPT_OR_NOTHROW { __builtin_trap() /* STUB: not implemented */; }
+    self_aware& operator=(self_aware&&) RTTR_NOEXCEPT_OR_NOTHROW { __builtin_trap() /* STUB: not implemented */; }
 
     const self_aware* self = this;
 };

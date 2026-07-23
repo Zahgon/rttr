@@ -36,8 +36,8 @@ struct method_order_test_base
     method_order_test_base() = default ;
     virtual ~method_order_test_base() = default ;
 
-    std::string whoami() { return "I am a base method" ; }
-    virtual std::string vwhoami() { return "I am a virtual base method" ; }
+    std::string whoami() { __builtin_trap() /* STUB: not implemented */; }
+    virtual std::string vwhoami() { __builtin_trap() /* STUB: not implemented */; }
 
     RTTR_ENABLE()
 
@@ -137,9 +137,7 @@ TEST_CASE("method - approach1_order_nonvirt_methods_base()", "[method]")
 }
 
 TEST_CASE("method - approach1_order_nonvirt_methods_derived()", "[method]")
-{
-    check_nonvirt_meth_order1<method_order_test_derived>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 TEST_CASE("method - approach1_order_virt_methods_base()", "[method]")
 {

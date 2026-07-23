@@ -40,68 +40,22 @@ namespace detail
 /////////////////////////////////////////////////////////////////////////////////////////
 
 static RTTR_INLINE bool is_floating_point(const type& type)
-{
-    return (type == type::get<float>() || type == type::get<double>());
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 static RTTR_INLINE bool almost_equal(double p1, double p2)
-{
-    return (std::abs(p1 - p2) * 1000000000000. <= std::min(std::abs(p1), std::abs(p2)));
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool variant_compare_equal(const variant& lhs, const type& lhs_type, const variant& rhs, const type& rhs_type, bool& ok)
-{
-    ok = true;
-    if (is_floating_point(lhs_type) || is_floating_point(rhs_type))
-    {
-        return almost_equal(lhs.to_double(), rhs.to_double());
-    }
-    else
-    {
-        return (lhs.to_int64() == rhs.to_int64());
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool variant_compare_less(const variant& lhs, const type& lhs_type, const variant& rhs, const type& rhs_type, bool& ok)
-{
-    ok = true;
-    if (lhs_type.is_arithmetic() && rhs_type.is_arithmetic())
-    {
-        if (is_floating_point(lhs_type) || is_floating_point(rhs_type))
-            return (lhs.to_double() < rhs.to_double());
-        else
-            return (lhs.to_int64() < rhs.to_int64());
-    }
-    else
-    {
-        variant lhs_tmp;
-        if (lhs.convert(rhs_type, lhs_tmp))
-            return lhs_tmp.compare_less(rhs, ok);
-
-        if (!lhs.is_nullptr() && rhs.is_nullptr())
-            return false;
-
-        // as last try, do a string conversion
-        bool ok1 = false;
-        bool ok2 = false;
-        auto ret = (lhs.to_string(&ok1) < rhs.to_string(&ok2));
-        if (ok1 && ok2)
-        {
-            return ret;
-        }
-        else
-        {
-            ok = false;
-            return false;
-        }
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

@@ -41,16 +41,11 @@ namespace detail
 
 template<>
 method create_item(const method_wrapper_base* wrapper)
-{
-    return method(wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 template<>
 method create_invalid_item()
-{
-    static const method_wrapper_base invalid_wrapper(string_view(), detail::get_invalid_type());
-    return method(&invalid_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // end namespace detail;
 
@@ -58,158 +53,114 @@ method create_invalid_item()
 
 method::method(const detail::method_wrapper_base* wrapper) RTTR_NOEXCEPT
 :   m_wrapper(wrapper)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool method::is_valid() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 method::operator bool() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view method::get_name() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_name();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 access_levels method::get_access_level() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_access_level();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool method::is_static() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_static();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type method::get_return_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_return_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type method::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_declaring_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<parameter_info> method::get_parameter_infos() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_parameter_infos();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view method::get_signature() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_signature();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::get_metadata(const variant& key) const
-{
-    return m_wrapper->get_metadata(key);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object) const
-{
-    return m_wrapper->invoke(object);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object, argument arg1) const
-{
-    return m_wrapper->invoke(object, arg1);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object, argument arg1, argument arg2) const
-{
-    return m_wrapper->invoke(object, arg1, arg2);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object, argument arg1, argument arg2, argument arg3) const
-{
-    return m_wrapper->invoke(object, arg1, arg2, arg3);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object, argument arg1, argument arg2, argument arg3, argument arg4) const
-{
-    return m_wrapper->invoke(object, arg1, arg2, arg3, arg4);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object, argument arg1, argument arg2, argument arg3, argument arg4,
                        argument arg5) const
-{
-    return m_wrapper->invoke(object, arg1, arg2, arg3, arg4, arg5);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke(instance object, argument arg1, argument arg2, argument arg3, argument arg4,
                        argument arg5, argument arg6) const
-{
-    return m_wrapper->invoke(object, arg1, arg2, arg3, arg4, arg5, arg6);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method::invoke_variadic(instance object, std::vector<argument> args) const
-{
-    return m_wrapper->invoke_variadic(object, args);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool method::operator==(const method& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper == other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool method::operator!=(const method& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper != other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method::visit(visitor& visitor) const RTTR_NOEXCEPT
-{
-    m_wrapper->visit(visitor, method(*this));
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

@@ -34,15 +34,15 @@ using namespace std;
 
 struct method_invoke_test
 {
-    method_invoke_test() { for (auto& item : m_invoked) { item = false; } }
-    void func_0(){ m_invoked[0] = true; }
-    void func_1(int) { m_invoked[1] = true; }
-    void func_2(int, int) { m_invoked[2] = true; }
-    void func_3(int, int, int) { m_invoked[3] = true; }
-    void func_4(int, int, int, int) { m_invoked[4] = true; }
-    void func_5(int, int, int, int, int) { m_invoked[5] = true; }
-    void func_6(int, int, int, int, int, int) { m_invoked[6] = true; }
-    void func_7(int, int, int, int, int, int, int) { m_invoked[7] = true; }
+    method_invoke_test() { __builtin_trap() /* STUB: not implemented */; }
+    void func_0(){ __builtin_trap() /* STUB: not implemented */; }
+    void func_1(int) { __builtin_trap() /* STUB: not implemented */; }
+    void func_2(int, int) { __builtin_trap() /* STUB: not implemented */; }
+    void func_3(int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    void func_4(int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    void func_5(int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    void func_6(int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
+    void func_7(int, int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; }
 
     std::array<bool, 8> m_invoked;
 };

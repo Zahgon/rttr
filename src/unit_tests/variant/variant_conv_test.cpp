@@ -36,13 +36,13 @@ namespace
 
 struct point
 {
-    point(int x, int y) : _x(x), _y(y) {}
+    point(int x, int y) : _x(x), _y(y) { __builtin_trap() /* STUB: not implemented */; }
 
-    point(const point& other) : _x(other._x), _y(other._y) { }
+    point(const point& other) : _x(other._x), _y(other._y) { __builtin_trap() /* STUB: not implemented */; }
 
-    point(point&& other) : _x(other._x), _y(other._y) { other._x = 0; other._y = 0; }
+    point(point&& other) : _x(other._x), _y(other._y) { __builtin_trap() /* STUB: not implemented */; }
 
-    bool operator ==(const point& other) const { return (_x == other._x && _y == other._y); }
+    bool operator ==(const point& other) const { __builtin_trap() /* STUB: not implemented */; }
     int _x;
     int _y;
 };
@@ -51,39 +51,31 @@ template<class T>
 static
 typename std::enable_if<!std::numeric_limits<T>::is_integer, bool>::type
 almost_equal(T x, T y)
-{
-    return std::abs(x - y) <= std::numeric_limits<T>::epsilon();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 struct vector2d
 {
-    vector2d(int x, int y) : _x(x), _y(y) {}
+    vector2d(int x, int y) : _x(x), _y(y) { __builtin_trap() /* STUB: not implemented */; }
     int _x;
     int _y;
 };
 
 static std::string convert_to_string(const point& p, bool& ok)
-{
-    ok = true;
-    return std::to_string(p._x) + ", " + std::to_string(p._y);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 static vector2d convert_to_vector(const point& p, bool& ok)
-{
-    ok = true;
-    return vector2d(p._x, p._y);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 struct base
 {
-    virtual ~base() {};
+    virtual ~base() { __builtin_trap() /* STUB: not implemented */; };
     int dummy;
     RTTR_ENABLE()
 };
 
 struct derived : virtual base
 {
-    virtual ~derived() {};
+    virtual ~derived() { __builtin_trap() /* STUB: not implemented */; };
     double dummy2;
     RTTR_ENABLE(base)
 };
@@ -104,16 +96,7 @@ enum class test_enum
 } // end anonymous namespace
 
 RTTR_REGISTRATION
-{
-    type::register_converter_func(convert_to_string);
-    type::register_converter_func(convert_to_vector);
-
-    registration::enumeration<test_enum>("test_enum")
-        (
-            value("first", test_enum::first),
-            value("second", test_enum::second)
-    );
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

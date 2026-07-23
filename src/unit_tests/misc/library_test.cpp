@@ -46,10 +46,7 @@ using namespace rttr;
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool does_plugin_type_exist()
-{
-    return type::get_by_name("test_plugin_class").is_valid() &&
-           type::get_by_name("test_container_plugin").is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

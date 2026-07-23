@@ -41,58 +41,16 @@ namespace
 {
 
 bool is_absolute_path(const std::string& file_name)
-{
-    return (!file_name.empty() && file_name[0] == '/');
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 std::vector<std::string> get_suffixes_sys(const std::string& version)
-{
-    std::vector<std::string> result;
-
-#if RTTR_PLATFORM == RTTR_PLATFORM_LINUX
-
-    if (!version.empty())
-        result.emplace_back(".so." + version);
-    else
-        result.emplace_back(".so");
-#endif
-
-
-#if RTTR_PLATFORM == RTTR_PLATFORM_APPLE
-
-    if (!version.empty())
-    {
-        result.emplace_back("." + version + ".bundle");
-        result.emplace_back("." + version + ".dylib");
-    }
-    else
-    {
-        result.emplace_back(".bundle");
-        result.emplace_back(".dylib");
-    }
-#endif
-
-    return result;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 bool file_exist(const std::string& fileName)
-{
-    if (auto file = fopen(fileName.c_str(), "r"))
-    {
-        fclose(file);
-        return true;
-    } else
-    {
-        return false;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 static rttr::string_view get_error()
-{
-    using namespace rttr;
-    auto err = dlerror();
-    return err ? string_view(err): string_view();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // end namespace anonymous
 
@@ -104,71 +62,12 @@ namespace detail
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool library_private::load_native()
-{
-    std::vector<std::string> prefix_list = {"lib"};
-    std::vector<std::string> suffix_list = get_suffixes_sys(m_version);
-
-    if (is_absolute_path(m_file_name))
-    {
-        suffix_list.insert(suffix_list.begin(), std::string());
-        prefix_list.insert(prefix_list.begin(), std::string());
-    }
-    else
-    {
-        suffix_list.push_back(std::string());
-        prefix_list.push_back(std::string());
-    }
-
-    int dl_flags = RTLD_NOW;
-    auto retry = true;
-    std::string attempt;
-
-    for (auto prefix = 0u; retry && !m_handle && prefix < prefix_list.size(); ++prefix)
-    {
-        for (auto suffix = 0u; retry && !m_handle && suffix < suffix_list.size(); ++suffix)
-        {
-            // don't attach prefix or suffix when it is already there
-            if (!prefix_list[prefix].empty() && starts_with(m_file_name, prefix_list[prefix]))
-                continue;
-            if (!suffix_list[suffix].empty() && ends_with(m_file_name, suffix_list[suffix]))
-                continue;
-
-            attempt = prefix_list[prefix] + m_file_name + suffix_list[suffix];
-
-            m_handle = dlopen(attempt.c_str(), dl_flags);
-            if (!m_handle && is_absolute_path(m_file_name) && file_exist(attempt))
-            {
-                retry = false;
-            }
-        }
-
-    }
-
-    if (!m_handle)
-    {
-        m_error_string = "Cannot load library " + m_file_name + " " + get_error();
-    }
-    else
-    {
-        m_qualifed_file_name = attempt;
-        m_error_string.clear();
-    }
-
-    return (m_handle != nullptr);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool library_private::unload_native()
-{
-    if (dlclose(m_handle))
-    {
-         m_error_string = "Cannot unload library: '" + m_file_name + "'" +  get_error();
-         return false;
-    }
-
-    return true;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

@@ -37,58 +37,42 @@ namespace rttr
 
 parameter_info::parameter_info(const detail::parameter_info_wrapper_base* wrapper) RTTR_NOEXCEPT
 :   m_wrapper(wrapper)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type parameter_info::get_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool parameter_info::has_default_value() const RTTR_NOEXCEPT
-{
-    return m_wrapper->has_default_value();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant parameter_info::get_default_value() const
-{
-    return m_wrapper->get_default_value();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view parameter_info::get_name() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_name();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 uint32_t parameter_info::get_index() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_index();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool parameter_info::operator==(const parameter_info& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper == other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool parameter_info::operator!=(const parameter_info& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper != other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

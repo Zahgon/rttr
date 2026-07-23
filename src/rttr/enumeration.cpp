@@ -40,16 +40,11 @@ namespace detail
 {
 template<>
 enumeration create_item(const enumeration_wrapper_base* wrapper)
-{
-    return enumeration(wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 template<>
 enumeration create_invalid_item()
-{
-    static const enumeration_wrapper_base invalid_wrapper;
-    return enumeration(&invalid_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // end namespace detail
 
@@ -57,100 +52,72 @@ enumeration create_invalid_item()
 
 enumeration::enumeration(const detail::enumeration_wrapper_base* wrapper) RTTR_NOEXCEPT
 :   m_wrapper(wrapper)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool enumeration::is_valid() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 enumeration::operator bool() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view enumeration::get_name() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_type().get_name();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type enumeration::get_underlying_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_underlying_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type enumeration::get_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type enumeration::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_declaring_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant enumeration::get_metadata(const variant& key) const
-{
-    return m_wrapper->get_metadata(key);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<string_view> enumeration::get_names() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_names();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<variant> enumeration::get_values() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_values();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view enumeration::value_to_name(argument value) const
-{
-    return m_wrapper->value_to_name(value);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant enumeration::name_to_value(string_view name) const
-{
-    return m_wrapper->name_to_value(name);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool enumeration::operator==(const enumeration& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper == other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool enumeration::operator!=(const enumeration& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper != other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

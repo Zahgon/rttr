@@ -35,7 +35,7 @@ class test_container_plugin
 {
 public:
     test_container_plugin()
-    {}
+    { __builtin_trap() /* STUB: not implemented */; }
 
     int my_array[100];
 

@@ -32,7 +32,7 @@ using namespace rttr;
 
 struct instance_base
 {
-    virtual ~instance_base() {}
+    virtual ~instance_base() { __builtin_trap() /* STUB: not implemented */; }
 
     RTTR_ENABLE()
 };

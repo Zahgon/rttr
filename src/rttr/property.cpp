@@ -43,16 +43,11 @@ namespace detail
 
 template<>
 property create_item(const property_wrapper_base* wrapper)
-{
-    return property(wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 template<>
 property create_invalid_item()
-{
-    static const detail::property_wrapper_base invalid_wrapper(string_view(), detail::get_invalid_type());
-    return property(&invalid_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // end namespace detail;
 
@@ -60,120 +55,87 @@ property create_invalid_item()
 
 property::property(const detail::property_wrapper_base* wrapper) RTTR_NOEXCEPT
 :   m_wrapper(wrapper)
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::is_valid() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 property::operator bool() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 access_levels property::get_access_level() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_access_level();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::is_readonly() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_readonly();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::is_static() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_static();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::is_enumeration() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_type().is_enumeration();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 enumeration property::get_enumeration() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_type().get_enumeration();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view property::get_name() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_name();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type property::get_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type property::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_declaring_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::set_value(instance object, argument arg) const
-{
-    return m_wrapper->set_value(object, arg);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant property::get_value(instance object) const
-{
-    return m_wrapper->get_value(object);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant property::get_metadata(const variant& key) const
-{
-    return m_wrapper->get_metadata(key);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::operator==(const property& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper == other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool property::operator!=(const property& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper != other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void property::visit(visitor& visitor) const RTTR_NOEXCEPT
-{
-    m_wrapper->visit(visitor, property(*this));
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

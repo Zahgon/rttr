@@ -42,7 +42,7 @@ struct type_with_less_than_operator
 {
     int i;
 
-    bool operator<(const type_with_less_than_operator& rhs) const { return (i < rhs.i); }
+    bool operator<(const type_with_less_than_operator& rhs) const { __builtin_trap() /* STUB: not implemented */; }
 };
 
 template<typename T>
@@ -50,7 +50,7 @@ struct template_type_with_less_than_operator
 {
     T i;
 
-    bool operator<(const template_type_with_less_than_operator<T>& rhs) const { return (i < rhs.i); }
+    bool operator<(const template_type_with_less_than_operator<T>& rhs) const { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

@@ -41,16 +41,11 @@ namespace detail
 
 template<>
 constructor create_item(const constructor_wrapper_base* wrapper)
-{
-    return constructor(wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 template<>
 constructor create_invalid_item()
-{
-    static const constructor_wrapper_base invalid_wrapper;
-    return constructor(&invalid_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 } // end namespace detail
 
@@ -58,145 +53,105 @@ constructor create_invalid_item()
 
 constructor::constructor(const detail::constructor_wrapper_base* wrapper) RTTR_NOEXCEPT
 :   m_wrapper(wrapper)
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool constructor::is_valid() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 constructor::operator bool() const RTTR_NOEXCEPT
-{
-    return m_wrapper->is_valid();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 access_levels constructor::get_access_level() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_access_level();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type constructor::get_instantiated_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_instantiated_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type constructor::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_declaring_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view constructor::get_signature() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_signature();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<parameter_info> constructor::get_parameter_infos() const RTTR_NOEXCEPT
-{
-    return m_wrapper->get_parameter_infos();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::get_metadata(const variant& key) const
-{
-    return m_wrapper->get_metadata(key);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke() const
-{
-    return m_wrapper->invoke();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke(argument arg1) const
-{
-    return m_wrapper->invoke(arg1);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke(argument arg1, argument arg2) const
-{
-    return m_wrapper->invoke(arg1, arg2);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke(argument arg1, argument arg2, argument arg3) const
-{
-    return m_wrapper->invoke(arg1, arg2, arg3);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke(argument arg1, argument arg2, argument arg3, argument arg4) const
-{
-    return m_wrapper->invoke(arg1, arg2, arg3, arg4);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke(argument arg1, argument arg2, argument arg3, argument arg4,
                             argument arg5) const
-{
-    return m_wrapper->invoke(arg1, arg2, arg3, arg4, arg5);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke(argument arg1, argument arg2, argument arg3, argument arg4,
                             argument arg5, argument arg6) const
-{
-    return m_wrapper->invoke(arg1, arg2, arg3, arg4, arg5, arg6);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant constructor::invoke_variadic(std::vector<argument> args) const
-{
-    return m_wrapper->invoke_variadic(args);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool constructor::operator==(const constructor& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper == other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool constructor::operator!=(const constructor& other) const RTTR_NOEXCEPT
-{
-    return (m_wrapper != other.m_wrapper);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void constructor::visit(visitor& visitor) const RTTR_NOEXCEPT
-{
-    m_wrapper->visit(visitor, constructor(*this));
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

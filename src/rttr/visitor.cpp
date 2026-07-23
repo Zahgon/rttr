@@ -33,76 +33,37 @@ namespace rttr
 /////////////////////////////////////////////////////////////////////////////////////////
 
 visitor::visitor()
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 visitor::~visitor()
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void visitor::visit(type t)
-{
-    // first we visit all base classes
-    for (auto& t_ : t.get_base_classes())
-        visit_impl(t_);
-
-    // as last step, the current type itself
-    visit_impl(t);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void visitor::visit_impl(const type& t)
-{
-    t.visit(*this, detail::type_of_visit::begin_visit_type);
-    const auto filter = filter_item::instance_item | filter_item::static_item |
-                        filter_item::public_access | filter_item::non_public_access |
-                        filter_item::declared_only;
-
-    for (auto ctor : t.get_constructors(filter))
-    {
-        ctor.visit(*this);
-    }
-
-    for (auto prop : t.get_properties(filter))
-    {
-        prop.visit(*this);
-    }
-
-    for (auto meth : t.get_methods(filter))
-    {
-        meth.visit(*this);
-    }
-
-    t.visit(*this, detail::type_of_visit::end_visit_type);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void visitor::visit(method meth)
-{
-    meth.visit(*this);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void visitor::visit(constructor ctor)
-{
-    ctor.visit(*this);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void visitor::visit(property prop)
-{
-    prop.visit(*this);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

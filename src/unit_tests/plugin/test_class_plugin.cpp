@@ -39,17 +39,13 @@ class test_plugin_class
 {
 public:
     test_plugin_class()
-    {}
+    { __builtin_trap() /* STUB: not implemented */; }
 
     void set_point(point2D point)
-    {
-        m_point = point;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     point2D get_point() const
-    {
-        return m_point;
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
 
     point2D m_point;
@@ -57,7 +53,7 @@ public:
 
 struct derived_plugin_class : base_test_class
 {
-    derived_plugin_class() {}
+    derived_plugin_class() { __builtin_trap() /* STUB: not implemented */; }
 
     int value;
 

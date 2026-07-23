@@ -33,39 +33,32 @@ using namespace rttr;
 struct ctor_default_arg_test
 {
     ctor_default_arg_test(int value1, bool value2, const std::string& text)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     ctor_default_arg_test(int value1)
-    {
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 
     static std::shared_ptr<ctor_default_arg_test> create_object(int value1, bool value2, const std::string& value3)
-    {
-        if (value1 == 23 && value2 == true && value3 == std::string("default text"))
-            return std::make_shared<ctor_default_arg_test>(value1, value2, value3);
-        else
-            return std::shared_ptr<ctor_default_arg_test>();
-    }
+    { __builtin_trap() /* STUB: not implemented */; }
 };
 
 struct ctor_default_arg_invoke_test
 {
-    ctor_default_arg_invoke_test(int) {};
-    ctor_default_arg_invoke_test(int, int) {};
-    ctor_default_arg_invoke_test(int, int, int) {};
-    ctor_default_arg_invoke_test(int, int, int, int) {};
-    ctor_default_arg_invoke_test(int, int, int, int, int) {};
-    ctor_default_arg_invoke_test(int, int, int, int, int, int) {};
-    ctor_default_arg_invoke_test(int, int, int, int, int, int, int) {};
+    ctor_default_arg_invoke_test(int) { __builtin_trap() /* STUB: not implemented */; };
+    ctor_default_arg_invoke_test(int, int) { __builtin_trap() /* STUB: not implemented */; };
+    ctor_default_arg_invoke_test(int, int, int) { __builtin_trap() /* STUB: not implemented */; };
+    ctor_default_arg_invoke_test(int, int, int, int) { __builtin_trap() /* STUB: not implemented */; };
+    ctor_default_arg_invoke_test(int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; };
+    ctor_default_arg_invoke_test(int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; };
+    ctor_default_arg_invoke_test(int, int, int, int, int, int, int) { __builtin_trap() /* STUB: not implemented */; };
 
-    static ctor_default_arg_invoke_test create(int a) { return ctor_default_arg_invoke_test(a); }
-    static ctor_default_arg_invoke_test create(int a, int b) { return ctor_default_arg_invoke_test(a, b); }
-    static ctor_default_arg_invoke_test create(int a, int b, int c) { return ctor_default_arg_invoke_test(a, b, c); }
-    static ctor_default_arg_invoke_test create(int a, int b, int c, int d) { return ctor_default_arg_invoke_test(a, b, c, d); }
-    static ctor_default_arg_invoke_test create(int a, int b, int c, int d, int e) { return ctor_default_arg_invoke_test(a, b, c, d, e); }
-    static ctor_default_arg_invoke_test create(int a, int b, int c, int d, int e, int f) { return ctor_default_arg_invoke_test(a, b, c, d, e, f); }
-    static ctor_default_arg_invoke_test create(int a, int b, int c, int d, int e, int f, int g) { return ctor_default_arg_invoke_test(a, b, c, d, e, f, g); }
+    static ctor_default_arg_invoke_test create(int a) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_default_arg_invoke_test create(int a, int b) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_default_arg_invoke_test create(int a, int b, int c) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_default_arg_invoke_test create(int a, int b, int c, int d) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_default_arg_invoke_test create(int a, int b, int c, int d, int e) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_default_arg_invoke_test create(int a, int b, int c, int d, int e, int f) { __builtin_trap() /* STUB: not implemented */; }
+    static ctor_default_arg_invoke_test create(int a, int b, int c, int d, int e, int f, int g) { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

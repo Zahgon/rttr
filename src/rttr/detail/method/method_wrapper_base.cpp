@@ -44,196 +44,126 @@ namespace detail
 method_wrapper_base::method_wrapper_base(string_view name, type declaring_type) RTTR_NOEXCEPT
 :   m_name(name),
     m_declaring_type(declaring_type)
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 method_wrapper_base::~method_wrapper_base()
-{
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_wrapper_base::init() RTTR_NOEXCEPT
-{
-    create_signature_string();
-    // register the underlying type with the following calls:
-    get_return_type();
-    get_parameter_infos();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view method_wrapper_base::get_name() const RTTR_NOEXCEPT
-{
-    return m_name;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type method_wrapper_base::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_declaring_type;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view method_wrapper_base::get_signature() const RTTR_NOEXCEPT
-{
-    return m_signature_view;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_wrapper_base::create_signature_string() RTTR_NOEXCEPT
-{
-    if (!m_signature.empty())
-        return;
-
-    if (get_name().empty())
-        return;
-
-    const auto param_list = get_parameter_infos();
-    m_signature = std::string(get_name()) + "( ";
-    auto ref_list = get_is_reference();
-    auto const_list = get_is_const();
-    for (const auto& param : param_list)
-    {
-        m_signature += param.get_type().get_name().to_string() + string(is_const_list[const_list[param.get_index()]]) + string(is_ref_list[ref_list[param.get_index()]]);
-        if (param.get_index() < param_list.size() - 1)
-            m_signature += ", ";
-    }
-    if (param_list.empty())
-        m_signature += ")";
-    else
-        m_signature += " )";
-
-    m_signature_view = m_signature;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool method_wrapper_base::is_valid() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 access_levels method_wrapper_base::get_access_level() const RTTR_NOEXCEPT
-{
-    return access_levels::public_access;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type method_wrapper_base::get_return_type() const RTTR_NOEXCEPT
-{
-    return get_invalid_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool method_wrapper_base::is_static() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 std::vector<bool> method_wrapper_base::get_is_reference() const RTTR_NOEXCEPT
-{
-    return std::vector<bool>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 std::vector<bool> method_wrapper_base::get_is_const() const RTTR_NOEXCEPT
-{
-    return std::vector<bool>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<parameter_info> method_wrapper_base::get_parameter_infos() const RTTR_NOEXCEPT
-{
-    return array_range<parameter_info>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::get_metadata(const variant& key) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 
 variant method_wrapper_base::invoke(instance& object) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke(instance& object, argument& arg1) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke(instance& object, argument& arg1, argument& arg2) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke(instance& object, argument& arg1, argument& arg2, argument& arg3) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke(instance& object, argument& arg1, argument& arg2, argument& arg3,
                                     argument& arg4) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke(instance& object, argument& arg1, argument& arg2, argument& arg3,
                                     argument& arg4, argument& arg5) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke(instance& object, argument& arg1, argument& arg2, argument& arg3,
                                     argument& arg4, argument& arg5, argument& arg6) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant method_wrapper_base::invoke_variadic(const instance& object, std::vector<argument>& args) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void method_wrapper_base::visit(visitor& visitor, method m) const RTTR_NOEXCEPT
-{
-
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

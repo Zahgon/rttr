@@ -33,12 +33,12 @@ using namespace std;
 
 struct constructor_query_test
 {
-    constructor_query_test() {  }
-    constructor_query_test(int) {  }
-    constructor_query_test(std::string) {  }
-    constructor_query_test(const constructor_query_test&){}
+    constructor_query_test() { __builtin_trap() /* STUB: not implemented */; }
+    constructor_query_test(int) { __builtin_trap() /* STUB: not implemented */; }
+    constructor_query_test(std::string) { __builtin_trap() /* STUB: not implemented */; }
+    constructor_query_test(const constructor_query_test&){ __builtin_trap() /* STUB: not implemented */; }
 
-    static constructor_query_test create_object(int v) { return constructor_query_test(v); }
+    static constructor_query_test create_object(int v) { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

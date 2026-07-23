@@ -42,8 +42,8 @@ struct type_with_less_than_operator_2 // important, other name
 {
     int i;
 
-    bool operator<(const type_with_less_than_operator_2& rhs) const { return (i < rhs.i); }
-    bool operator==(const type_with_less_than_operator_2& other) const { return (i == other.i); }
+    bool operator<(const type_with_less_than_operator_2& rhs) const { __builtin_trap() /* STUB: not implemented */; }
+    bool operator==(const type_with_less_than_operator_2& other) const { __builtin_trap() /* STUB: not implemented */; }
 };
 
 /////////////////////////////////////////////////////////////////////////////////////////

@@ -37,65 +37,22 @@ namespace detail
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view get_enumeration_name(const argument& arg)
-{
-    return arg.get_type().get_enumeration().value_to_name(arg);
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool to_enumeration(string_view from, argument& to)
-{
-    auto& var_ref = to.get_value<std::reference_wrapper<variant>>();
-    variant& var = var_ref.get();
-    const type enum_type = var.get_value<type>();
-    if (variant var_tmp = enum_type.get_enumeration().name_to_value(from))
-    {
-        var = var_tmp;
-        return var.is_valid();
-    }
-    else
-    {
-        return false;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool to_enumeration(const variant& from, argument& to)
-{
-    auto& var_ref = to.get_value<std::reference_wrapper<variant>>();
-    variant& var = var_ref.get();
-    const type enum_type = var.get_value<type>();
-    const enumeration e = enum_type.get_enumeration();
-    const type underlying_enum_type = e.get_underlying_type();
-    for (const auto& value : e.get_values())
-    {
-        variant var_cpy = value;
-        const bool ret = var_cpy.convert(underlying_enum_type);
-        if (ret && var_cpy == from)
-        {
-            var = value;
-            return var.is_valid();
-        }
-    }
-
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool is_variant_with_enum(const argument& arg)
-{
-    if (arg.is_type<std::reference_wrapper<variant>>())
-    {
-        const auto& var = arg.get_value<std::reference_wrapper<variant>>().get();
-        return (var.is_type<type>() && var.get_value<type>().is_enumeration());
-    }
-    else
-    {
-        return false;
-    }
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

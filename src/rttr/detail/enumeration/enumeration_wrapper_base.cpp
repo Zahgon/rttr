@@ -49,72 +49,52 @@ enumeration_wrapper_base::~enumeration_wrapper_base() RTTR_NOEXCEPT
 /////////////////////////////////////////////////////////////////////////////////////////
 
 void enumeration_wrapper_base::set_declaring_type(type declaring_type) RTTR_NOEXCEPT
-{
-    m_declaring_type = declaring_type;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type enumeration_wrapper_base::get_declaring_type() const RTTR_NOEXCEPT
-{
-    return m_declaring_type;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 bool enumeration_wrapper_base::is_valid() const RTTR_NOEXCEPT
-{
-    return false;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type enumeration_wrapper_base::get_underlying_type() const RTTR_NOEXCEPT
-{
-    return get_invalid_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 type enumeration_wrapper_base::get_type() const RTTR_NOEXCEPT
-{
-    return get_invalid_type();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<string_view> enumeration_wrapper_base::get_names() const RTTR_NOEXCEPT
-{
-    return array_range<string_view>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 array_range<variant> enumeration_wrapper_base::get_values() const RTTR_NOEXCEPT
-{
-    return array_range<variant>();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 string_view enumeration_wrapper_base::value_to_name(argument& value) const
-{
-    return string_view();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant enumeration_wrapper_base::name_to_value(string_view name) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 
 variant enumeration_wrapper_base::get_metadata(const variant& key) const
-{
-    return variant();
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 /////////////////////////////////////////////////////////////////////////////////////////
 

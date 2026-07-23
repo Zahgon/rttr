@@ -34,27 +34,27 @@ using namespace rttr;
 struct ctor_access_level_test
 {
     public:
-        ctor_access_level_test() { }
-        ctor_access_level_test(float) { }
-        ctor_access_level_test(float, float) { }
+        ctor_access_level_test() { __builtin_trap() /* STUB: not implemented */; }
+        ctor_access_level_test(float) { __builtin_trap() /* STUB: not implemented */; }
+        ctor_access_level_test(float, float) { __builtin_trap() /* STUB: not implemented */; }
 
-        static ctor_access_level_test create_object(std::string) { return {}; }
-        static ctor_access_level_test create_object_2(std::string, float) { return {}; }
-        static ctor_access_level_test create_object_3(std::string, int) { return {}; }
-        static ctor_access_level_test create_object_4(std::string, bool) { return {}; }
+        static ctor_access_level_test create_object(std::string) { __builtin_trap() /* STUB: not implemented */; }
+        static ctor_access_level_test create_object_2(std::string, float) { __builtin_trap() /* STUB: not implemented */; }
+        static ctor_access_level_test create_object_3(std::string, int) { __builtin_trap() /* STUB: not implemented */; }
+        static ctor_access_level_test create_object_4(std::string, bool) { __builtin_trap() /* STUB: not implemented */; }
 
         // ctors which gets metadata
-        static ctor_access_level_test create_object_5(std::size_t) { return {}; }
-        static ctor_access_level_test create_object_6(std::size_t, float) { return {}; }
-        static ctor_access_level_test create_object_7(std::size_t, int) { return {}; }
-        static ctor_access_level_test create_object_8(std::size_t, bool) { return {}; }
+        static ctor_access_level_test create_object_5(std::size_t) { __builtin_trap() /* STUB: not implemented */; }
+        static ctor_access_level_test create_object_6(std::size_t, float) { __builtin_trap() /* STUB: not implemented */; }
+        static ctor_access_level_test create_object_7(std::size_t, int) { __builtin_trap() /* STUB: not implemented */; }
+        static ctor_access_level_test create_object_8(std::size_t, bool) { __builtin_trap() /* STUB: not implemented */; }
 
     protected:
-        ctor_access_level_test(int) {}
-        ctor_access_level_test(int, int) {}
+        ctor_access_level_test(int) { __builtin_trap() /* STUB: not implemented */; }
+        ctor_access_level_test(int, int) { __builtin_trap() /* STUB: not implemented */; }
     private:
-        ctor_access_level_test(bool) {}
-        ctor_access_level_test(bool, bool) {}
+        ctor_access_level_test(bool) { __builtin_trap() /* STUB: not implemented */; }
+        ctor_access_level_test(bool, bool) { __builtin_trap() /* STUB: not implemented */; }
 
     RTTR_REGISTRATION_FRIEND
 };

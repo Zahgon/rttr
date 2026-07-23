@@ -200,11 +200,9 @@ static int move_count = 0;
 struct moveable_class
   {
     moveable_class(moveable_class&&)
-    {
-      ++move_count;
-    }
-    moveable_class() {}
-    moveable_class(const moveable_class&) {}
+    { __builtin_trap() /* STUB: not implemented */; }
+    moveable_class() { __builtin_trap() /* STUB: not implemented */; }
+    moveable_class(const moveable_class&) { __builtin_trap() /* STUB: not implemented */; }
     int value = 12;
 };
 

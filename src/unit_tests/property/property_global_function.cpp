@@ -42,23 +42,16 @@ using namespace std;
 
 static std::string g_name;
 
-int get_value() { return 512; }
+int get_value() { __builtin_trap() /* STUB: not implemented */; }
 
 static const std::string& get_name()
-{
-    return g_name;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 static void set_name(const std::string& text)
-{
-    g_name = text;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 static int& get_int_value()
-{
-    static int value = 42;
-    return value;
-}
+{ __builtin_trap() /* STUB: not implemented */; }
 
 
 /////////////////////////////////////////////////////////////////////////////////////////
